@@ -32,4 +32,6 @@ function assert(condition: boolean) {
   assert(id8.seq === 1);
   const id9 = idSeq.acquire(); // 0~3
   assert(id9.seq === 3);
+  const id10 = idSeq.acquire(); // 0~4
+  assert(id10.seq === 4);
 })();

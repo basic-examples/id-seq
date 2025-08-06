@@ -37,8 +37,7 @@ export class IdSeq {
         this.lower = this.lower.remove(next.lowerKey);
         lowest.value.upperKey = next.upperKey;
       } else {
-        const newHandle: Handle = { lowerKey: seq, upperKey: seq };
-        this.lower = this.lower.insert(seq, newHandle);
+        lowest.value.upperKey = seq;
       }
       return { seq, release: IdSeq.once(() => this.release(seq)) };
     }
