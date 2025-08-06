@@ -1,0 +1,32 @@
+{
+  "private": true,
+  "name": "id-seq-react",
+  "version": "0.0.0",
+  "description": "Sequential unique ID manager for React",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/basic-examples/id-seq.git",
+    "directory": "packages/react"
+  },
+  "license": "MIT",
+  "scripts": {
+    "build": "rimraf dist && tsc && cpy README.md dist && package-json-minifier",
+    "publish": "npm run build && cd dist && npm publish",
+    "test": "cd test && npm start"
+  },
+  "devDependencies": {
+    "@types/functional-red-black-tree": "^1.0.6",
+    "@types/node": "^24.1.0",
+    "@types/react": "^19.1.9",
+    "cpy-cli": "^5.0.0",
+    "package.json-minifier": "^0.0.4",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "id-seq": "^0.0.2"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0"
+  }
+}
